@@ -3,1998 +3,1998 @@
   "provenance": {
     "source": "Hyperliquid public API (info + leaderboard feed)",
     "method": "aggregate open BTC perp positions of top-activity wallets",
-    "generated_at": "2026-11-30T09:34:42+00:00",
-    "coverage_ratio_vs_oi": 0.3411068411952282,
+    "generated_at": "2026-11-30T09:44:42+00:00",
+    "coverage_ratio_vs_oi": 0.34122531584832927,
     "caveat": "Approximate market coverage from a wallet sample; not the full order book. liquidationPx is exchange-provided."
   },
   "market": {
     "coin": "BTC",
-    "mark_px": 59299.0,
-    "oracle_px": 59334.0,
-    "funding_hourly": -1.44821e-05,
-    "oi_btc": 37816.22962,
-    "oi_usd": 2242464600.23638
+    "mark_px": 59322.0,
+    "oracle_px": 59357.0,
+    "funding_hourly": -1.31927e-05,
+    "oi_btc": 37802.23732,
+    "oi_usd": 2242504322.29704
   },
   "signals": {
-    "cfi": 24.74,
+    "cfi": 24.81,
     "regime": "calm",
-    "asymmetry": 0.2861,
-    "long_pressure": 67541833.82973665,
-    "short_pressure": 121683493.56907791,
+    "asymmetry": 0.2877,
+    "long_pressure": 67619852.86387566,
+    "short_pressure": 122253789.24685012,
     "near_band_usd": {
       "0.02": {
-        "long": 10852596.349009,
-        "short": 89370126.19768499,
-        "total": 100222722.54669398
+        "long": 10460327.824115,
+        "short": 89403564.47898199,
+        "total": 99863892.30309698
       },
       "0.05": {
-        "long": 73015971.684922,
-        "short": 102687649.508744,
-        "total": 175703621.19366598
+        "long": 73269485.195239,
+        "short": 102641890.44427101,
+        "total": 175911375.63951
       },
       "0.10": {
-        "long": 105803735.489282,
-        "short": 184011673.57124892,
-        "total": 289815409.0605309
+        "long": 106562961.67862901,
+        "short": 183687789.228798,
+        "total": 290250750.907427
       }
     }
   },
   "coverage": {
     "n_wallets_queried": 2000.0,
-    "n_btc_positions": 250.0,
-    "sampled_notional_usd": 764920016.2787519,
-    "coverage_ratio": 0.3411068411952282
+    "n_btc_positions": 251.0,
+    "sampled_notional_usd": 765199245.6670511,
+    "coverage_ratio": 0.34122531584832927
   },
   "quality": {
-    "n_raw": 451,
+    "n_raw": 453,
     "n_null_liqpx": 93,
-    "n_dust_filtered": 35,
-    "n_far_filtered": 73
+    "n_dust_filtered": 37,
+    "n_far_filtered": 72
   },
   "histogram": [
     {
-      "price_low": 23719.600000000002,
-      "price_high": 24016.095,
-      "price_mid": 23867.847500000003,
+      "price_low": 23728.800000000003,
+      "price_high": 24025.410000000003,
+      "price_mid": 23877.105000000003,
       "distance_pct": -59.74999999999999,
+      "long_notional": 5135692.34376,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 24025.410000000003,
+      "price_high": 24322.020000000004,
+      "price_mid": 24173.715000000004,
+      "distance_pct": -59.24999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 24016.095,
-      "price_high": 24312.590000000004,
-      "price_mid": 24164.342500000002,
-      "distance_pct": -59.25,
-      "long_notional": 5128941.00384,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 24312.590000000004,
-      "price_high": 24609.085000000003,
-      "price_mid": 24460.8375,
-      "distance_pct": -58.75,
+      "price_low": 24322.020000000004,
+      "price_high": 24618.630000000005,
+      "price_mid": 24470.325000000004,
+      "distance_pct": -58.74999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 24609.085000000003,
-      "price_high": 24905.58,
-      "price_mid": 24757.332500000004,
+      "price_low": 24618.630000000005,
+      "price_high": 24915.24,
+      "price_mid": 24766.935000000005,
       "distance_pct": -58.24999999999999,
-      "long_notional": 0.0,
+      "long_notional": 237096.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 24905.58,
-      "price_high": 25202.075,
-      "price_mid": 25053.8275,
+      "price_low": 24915.24,
+      "price_high": 25211.850000000002,
+      "price_mid": 25063.545000000002,
       "distance_pct": -57.75,
-      "long_notional": 236908.0,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 25202.075,
-      "price_high": 25498.570000000003,
-      "price_mid": 25350.322500000002,
-      "distance_pct": -57.25,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 25498.570000000003,
-      "price_high": 25795.065000000002,
-      "price_mid": 25646.817500000005,
-      "distance_pct": -56.749999999999986,
-      "long_notional": 3669423.67864,
+      "price_low": 25211.850000000002,
+      "price_high": 25508.460000000003,
+      "price_mid": 25360.155000000002,
+      "distance_pct": -57.25,
+      "long_notional": 710688.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 25795.065000000002,
-      "price_high": 26091.56,
-      "price_mid": 25943.3125,
+      "price_low": 25508.460000000003,
+      "price_high": 25805.070000000003,
+      "price_mid": 25656.765000000003,
+      "distance_pct": -56.75,
+      "long_notional": 2957606.8147,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 25805.070000000003,
+      "price_high": 26101.680000000004,
+      "price_mid": 25953.375000000004,
       "distance_pct": -56.25,
-      "long_notional": 592641.0,
+      "long_notional": 593330.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 26091.56,
-      "price_high": 26388.055000000004,
-      "price_mid": 26239.807500000003,
+      "price_low": 26101.680000000004,
+      "price_high": 26398.290000000005,
+      "price_mid": 26249.985000000004,
       "distance_pct": -55.75,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 26388.055000000004,
-      "price_high": 26684.550000000003,
-      "price_mid": 26536.302500000005,
-      "distance_pct": -55.249999999999986,
+      "price_low": 26398.290000000005,
+      "price_high": 26694.9,
+      "price_mid": 26546.595,
+      "distance_pct": -55.25,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 26684.550000000003,
-      "price_high": 26981.045000000002,
-      "price_mid": 26832.7975,
+      "price_low": 26694.9,
+      "price_high": 26991.510000000002,
+      "price_mid": 26843.205,
       "distance_pct": -54.75,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 26981.045000000002,
-      "price_high": 27277.54,
-      "price_mid": 27129.292500000003,
+      "price_low": 26991.510000000002,
+      "price_high": 27288.120000000003,
+      "price_mid": 27139.815000000002,
       "distance_pct": -54.25,
-      "long_notional": 9409082.472,
+      "long_notional": 9421467.858,
       "short_notional": 0.0
     },
     {
-      "price_low": 27277.54,
-      "price_high": 27574.035000000003,
-      "price_mid": 27425.787500000002,
+      "price_low": 27288.120000000003,
+      "price_high": 27584.730000000003,
+      "price_mid": 27436.425000000003,
       "distance_pct": -53.75,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 27574.035000000003,
-      "price_high": 27870.530000000002,
-      "price_mid": 27722.2825,
+      "price_low": 27584.730000000003,
+      "price_high": 27881.340000000004,
+      "price_mid": 27733.035000000003,
       "distance_pct": -53.25,
-      "long_notional": 0.0,
+      "long_notional": 2188552.28064,
       "short_notional": 0.0
     },
     {
-      "price_low": 27870.530000000002,
-      "price_high": 28167.025,
-      "price_mid": 28018.777500000004,
+      "price_low": 27881.340000000004,
+      "price_high": 28177.950000000004,
+      "price_mid": 28029.645000000004,
       "distance_pct": -52.75,
-      "long_notional": 2190362.8032,
+      "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 28167.025,
-      "price_high": 28463.520000000004,
-      "price_mid": 28315.272500000003,
+      "price_low": 28177.950000000004,
+      "price_high": 28474.560000000005,
+      "price_mid": 28326.255000000005,
       "distance_pct": -52.25,
-      "long_notional": 0.0,
+      "long_notional": 4766114.87059,
       "short_notional": 0.0
     },
     {
-      "price_low": 28463.520000000004,
-      "price_high": 28760.015000000003,
-      "price_mid": 28611.7675,
+      "price_low": 28474.560000000005,
+      "price_high": 28771.170000000002,
+      "price_mid": 28622.865000000005,
       "distance_pct": -51.74999999999999,
-      "long_notional": 4772061.24402,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 28760.015000000003,
-      "price_high": 29056.510000000002,
-      "price_mid": 28908.262500000004,
-      "distance_pct": -51.24999999999999,
-      "long_notional": 2083479.36588,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 29056.510000000002,
-      "price_high": 29353.005,
-      "price_mid": 29204.7575,
-      "distance_pct": -50.74999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 29353.005,
-      "price_high": 29649.5,
-      "price_mid": 29501.252500000002,
+      "price_low": 28771.170000000002,
+      "price_high": 29067.780000000002,
+      "price_mid": 28919.475000000002,
+      "distance_pct": -51.24999999999999,
+      "long_notional": 2083162.85595,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 29067.780000000002,
+      "price_high": 29364.390000000003,
+      "price_mid": 29216.085000000003,
+      "distance_pct": -50.74999999999999,
+      "long_notional": 1364135.59722,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 29364.390000000003,
+      "price_high": 29661.000000000004,
+      "price_mid": 29512.695000000003,
       "distance_pct": -50.24999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 29649.5,
-      "price_high": 29945.995000000003,
-      "price_mid": 29797.7475,
-      "distance_pct": -49.75,
-      "long_notional": 1363445.08212,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 29945.995000000003,
-      "price_high": 30242.49,
-      "price_mid": 30094.2425,
-      "distance_pct": -49.25,
+      "price_low": 29661.000000000004,
+      "price_high": 29957.610000000004,
+      "price_mid": 29809.305000000004,
+      "distance_pct": -49.74999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 30242.49,
-      "price_high": 30538.985,
-      "price_mid": 30390.737500000003,
-      "distance_pct": -48.74999999999999,
-      "long_notional": 472593.2004,
+      "price_low": 29957.610000000004,
+      "price_high": 30254.220000000005,
+      "price_mid": 30105.915000000005,
+      "distance_pct": -49.24999999999999,
+      "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 30538.985,
-      "price_high": 30835.480000000003,
-      "price_mid": 30687.232500000002,
+      "price_low": 30254.220000000005,
+      "price_high": 30550.83,
+      "price_mid": 30402.525,
+      "distance_pct": -48.75,
+      "long_notional": 472051.254,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 30550.83,
+      "price_high": 30847.440000000002,
+      "price_mid": 30699.135000000002,
       "distance_pct": -48.25,
-      "long_notional": 108384.49605,
+      "long_notional": 108419.65867,
       "short_notional": 0.0
     },
     {
-      "price_low": 30835.480000000003,
-      "price_high": 31131.975000000002,
-      "price_mid": 30983.7275,
+      "price_low": 30847.440000000002,
+      "price_high": 31144.050000000003,
+      "price_mid": 30995.745000000003,
       "distance_pct": -47.75,
-      "long_notional": 11001968.76543,
+      "long_notional": 11007825.3681,
       "short_notional": 0.0
     },
     {
-      "price_low": 31131.975000000002,
-      "price_high": 31428.47,
-      "price_mid": 31280.222500000003,
+      "price_low": 31144.050000000003,
+      "price_high": 31440.660000000003,
+      "price_mid": 31292.355000000003,
       "distance_pct": -47.24999999999999,
-      "long_notional": 3001748.000076,
+      "long_notional": 3005237.80988,
       "short_notional": 0.0
     },
     {
-      "price_low": 31428.47,
-      "price_high": 31724.965000000004,
-      "price_mid": 31576.717500000002,
-      "distance_pct": -46.75,
+      "price_low": 31440.660000000003,
+      "price_high": 31737.270000000004,
+      "price_mid": 31588.965000000004,
+      "distance_pct": -46.74999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 31724.965000000004,
-      "price_high": 32021.460000000003,
-      "price_mid": 31873.2125,
-      "distance_pct": -46.25,
+      "price_low": 31737.270000000004,
+      "price_high": 32033.880000000005,
+      "price_mid": 31885.575000000004,
+      "distance_pct": -46.24999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 32021.460000000003,
-      "price_high": 32317.955,
-      "price_mid": 32169.707500000004,
+      "price_low": 32033.880000000005,
+      "price_high": 32330.490000000005,
+      "price_mid": 32182.185000000005,
       "distance_pct": -45.74999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 32317.955,
-      "price_high": 32614.450000000004,
-      "price_mid": 32466.202500000003,
+      "price_low": 32330.490000000005,
+      "price_high": 32627.100000000006,
+      "price_mid": 32478.795000000006,
       "distance_pct": -45.24999999999999,
-      "long_notional": 427831.28557,
+      "long_notional": 427701.34879,
       "short_notional": 0.0
     },
     {
-      "price_low": 32614.450000000004,
-      "price_high": 32910.94500000001,
-      "price_mid": 32762.697500000006,
+      "price_low": 32627.100000000006,
+      "price_high": 32923.71000000001,
+      "price_mid": 32775.405000000006,
       "distance_pct": -44.74999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 32910.94500000001,
-      "price_high": 33207.44,
-      "price_mid": 33059.192500000005,
-      "distance_pct": -44.24999999999999,
-      "long_notional": 4814086.328760001,
+      "price_low": 32923.71000000001,
+      "price_high": 33220.32000000001,
+      "price_mid": 33072.01500000001,
+      "distance_pct": -44.249999999999986,
+      "long_notional": 4820008.973442,
       "short_notional": 0.0
     },
     {
-      "price_low": 33207.44,
-      "price_high": 33503.935,
-      "price_mid": 33355.6875,
-      "distance_pct": -43.75,
+      "price_low": 33220.32000000001,
+      "price_high": 33516.93000000001,
+      "price_mid": 33368.62500000001,
+      "distance_pct": -43.749999999999986,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 33503.935,
-      "price_high": 33800.43,
-      "price_mid": 33652.182499999995,
-      "distance_pct": -43.25000000000001,
+      "price_low": 33516.93000000001,
+      "price_high": 33813.54,
+      "price_mid": 33665.235,
+      "distance_pct": -43.25,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 33800.43,
-      "price_high": 34096.925,
-      "price_mid": 33948.677500000005,
-      "distance_pct": -42.74999999999999,
+      "price_low": 33813.54,
+      "price_high": 34110.15000000001,
+      "price_mid": 33961.845,
+      "distance_pct": -42.75,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 34096.925,
-      "price_high": 34393.420000000006,
-      "price_mid": 34245.1725,
+      "price_low": 34110.15000000001,
+      "price_high": 34406.76,
+      "price_mid": 34258.455,
       "distance_pct": -42.25,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 34393.420000000006,
-      "price_high": 34689.915,
-      "price_mid": 34541.6675,
-      "distance_pct": -41.74999999999999,
+      "price_low": 34406.76,
+      "price_high": 34703.37,
+      "price_mid": 34555.065,
+      "distance_pct": -41.75,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 34689.915,
-      "price_high": 34986.41,
-      "price_mid": 34838.162500000006,
-      "distance_pct": -41.24999999999999,
-      "long_notional": 82954.2,
+      "price_low": 34703.37,
+      "price_high": 34999.98,
+      "price_mid": 34851.675,
+      "distance_pct": -41.25,
+      "long_notional": 83048.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 34986.41,
-      "price_high": 35282.905,
-      "price_mid": 35134.6575,
-      "distance_pct": -40.75,
+      "price_low": 34999.98,
+      "price_high": 35296.590000000004,
+      "price_mid": 35148.285,
+      "distance_pct": -40.74999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 35282.905,
-      "price_high": 35579.4,
-      "price_mid": 35431.1525,
-      "distance_pct": -40.25000000000001,
+      "price_low": 35296.590000000004,
+      "price_high": 35593.200000000004,
+      "price_mid": 35444.895000000004,
+      "distance_pct": -40.24999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 35579.4,
-      "price_high": 35875.895000000004,
-      "price_mid": 35727.64750000001,
+      "price_low": 35593.200000000004,
+      "price_high": 35889.810000000005,
+      "price_mid": 35741.505000000005,
       "distance_pct": -39.74999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 35875.895000000004,
-      "price_high": 36172.39,
-      "price_mid": 36024.1425,
+      "price_low": 35889.810000000005,
+      "price_high": 36186.420000000006,
+      "price_mid": 36038.115000000005,
       "distance_pct": -39.24999999999999,
-      "long_notional": 1185960.0,
+      "long_notional": 1184600.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 36172.39,
-      "price_high": 36468.885,
-      "price_mid": 36320.6375,
-      "distance_pct": -38.75000000000001,
+      "price_low": 36186.420000000006,
+      "price_high": 36483.030000000006,
+      "price_mid": 36334.725000000006,
+      "distance_pct": -38.74999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 36468.885,
-      "price_high": 36765.380000000005,
-      "price_mid": 36617.13250000001,
+      "price_low": 36483.030000000006,
+      "price_high": 36779.64000000001,
+      "price_mid": 36631.33500000001,
       "distance_pct": -38.24999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 36765.380000000005,
-      "price_high": 37061.875,
-      "price_mid": 36913.6275,
-      "distance_pct": -37.74999999999999,
-      "long_notional": 7714144.51674,
+      "price_low": 36779.64000000001,
+      "price_high": 37076.25000000001,
+      "price_mid": 36927.94500000001,
+      "distance_pct": -37.749999999999986,
+      "long_notional": 7722829.49269,
       "short_notional": 0.0
     },
     {
-      "price_low": 37061.875,
-      "price_high": 37358.37,
-      "price_mid": 37210.1225,
-      "distance_pct": -37.25000000000001,
-      "long_notional": 59256.0,
+      "price_low": 37076.25000000001,
+      "price_high": 37372.86,
+      "price_mid": 37224.55500000001,
+      "distance_pct": -37.249999999999986,
+      "long_notional": 59333.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 37358.37,
-      "price_high": 37654.865000000005,
-      "price_mid": 37506.61750000001,
-      "distance_pct": -36.749999999999986,
+      "price_low": 37372.86,
+      "price_high": 37669.47,
+      "price_mid": 37521.165,
+      "distance_pct": -36.75,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 37654.865000000005,
-      "price_high": 37951.36,
-      "price_mid": 37803.1125,
-      "distance_pct": -36.24999999999999,
+      "price_low": 37669.47,
+      "price_high": 37966.08,
+      "price_mid": 37817.775,
+      "distance_pct": -36.25,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 37951.36,
-      "price_high": 38247.855,
-      "price_mid": 38099.6075,
-      "distance_pct": -35.75000000000001,
+      "price_low": 37966.08,
+      "price_high": 38262.69,
+      "price_mid": 38114.385,
+      "distance_pct": -35.75,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 38247.855,
-      "price_high": 38544.350000000006,
-      "price_mid": 38396.10250000001,
-      "distance_pct": -35.249999999999986,
+      "price_low": 38262.69,
+      "price_high": 38559.3,
+      "price_mid": 38410.995,
+      "distance_pct": -35.25,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 38544.350000000006,
-      "price_high": 38840.845,
-      "price_mid": 38692.5975,
+      "price_low": 38559.3,
+      "price_high": 38855.91,
+      "price_mid": 38707.605,
       "distance_pct": -34.74999999999999,
-      "long_notional": 21322080.0,
+      "long_notional": 21335472.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 38840.845,
-      "price_high": 39137.340000000004,
-      "price_mid": 38989.0925,
-      "distance_pct": -34.25,
+      "price_low": 38855.91,
+      "price_high": 39152.520000000004,
+      "price_mid": 39004.215000000004,
+      "distance_pct": -34.24999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 39137.340000000004,
-      "price_high": 39433.83500000001,
-      "price_mid": 39285.58750000001,
-      "distance_pct": -33.749999999999986,
-      "long_notional": 31038.0176,
+      "price_low": 39152.520000000004,
+      "price_high": 39449.130000000005,
+      "price_mid": 39300.825000000004,
+      "distance_pct": -33.74999999999999,
+      "long_notional": 31076.25208,
       "short_notional": 0.0
     },
     {
-      "price_low": 39433.83500000001,
-      "price_high": 39730.33,
-      "price_mid": 39582.082500000004,
+      "price_low": 39449.130000000005,
+      "price_high": 39745.740000000005,
+      "price_mid": 39597.435000000005,
       "distance_pct": -33.24999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 39730.33,
-      "price_high": 40026.825000000004,
-      "price_mid": 39878.5775,
-      "distance_pct": -32.75,
-      "long_notional": 7407000.0,
+      "price_low": 39745.740000000005,
+      "price_high": 40042.350000000006,
+      "price_mid": 39894.045000000006,
+      "distance_pct": -32.74999999999999,
+      "long_notional": 7417000.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 40026.825000000004,
-      "price_high": 40323.32000000001,
-      "price_mid": 40175.07250000001,
-      "distance_pct": -32.249999999999986,
+      "price_low": 40042.350000000006,
+      "price_high": 40338.96000000001,
+      "price_mid": 40190.655000000006,
+      "distance_pct": -32.24999999999999,
+      "long_notional": 829430.0,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 40338.96000000001,
+      "price_high": 40635.57000000001,
+      "price_mid": 40487.26500000001,
+      "distance_pct": -31.74999999999999,
+      "long_notional": 9388113.5,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 40635.57000000001,
+      "price_high": 40932.18000000001,
+      "price_mid": 40783.87500000001,
+      "distance_pct": -31.24999999999999,
+      "long_notional": 100788.99,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 40932.18000000001,
+      "price_high": 41228.79000000001,
+      "price_mid": 41080.48500000001,
+      "distance_pct": -30.74999999999999,
+      "long_notional": 6244942.09846,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 41228.79000000001,
+      "price_high": 41525.40000000001,
+      "price_mid": 41377.09500000001,
+      "distance_pct": -30.24999999999999,
+      "long_notional": 296235.0,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 41525.40000000001,
+      "price_high": 41822.01000000001,
+      "price_mid": 41673.70500000001,
+      "distance_pct": -29.749999999999986,
+      "long_notional": 53954.111904,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 41822.01000000001,
+      "price_high": 42118.62000000001,
+      "price_mid": 41970.31500000001,
+      "distance_pct": -29.249999999999982,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 40323.32000000001,
-      "price_high": 40619.815,
-      "price_mid": 40471.567500000005,
-      "distance_pct": -31.749999999999996,
-      "long_notional": 9395721.5,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 40619.815,
-      "price_high": 40916.310000000005,
-      "price_mid": 40768.0625,
-      "distance_pct": -31.25,
-      "long_notional": 100810.593716,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 40916.310000000005,
-      "price_high": 41212.80500000001,
-      "price_mid": 41064.55750000001,
-      "distance_pct": -30.749999999999982,
-      "long_notional": 4418070.68584,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 41212.80500000001,
-      "price_high": 41509.3,
-      "price_mid": 41361.052500000005,
-      "distance_pct": -30.249999999999993,
-      "long_notional": 2175101.1502300003,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 41509.3,
-      "price_high": 41805.795,
-      "price_mid": 41657.5475,
-      "distance_pct": -29.75,
+      "price_low": 42118.62000000001,
+      "price_high": 42415.23,
+      "price_mid": 42266.925,
+      "distance_pct": -28.749999999999996,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 41805.795,
-      "price_high": 42102.29000000001,
-      "price_mid": 41954.0425,
-      "distance_pct": -29.249999999999993,
-      "long_notional": 0.0,
+      "price_low": 42415.23,
+      "price_high": 42711.840000000004,
+      "price_mid": 42563.535,
+      "distance_pct": -28.249999999999993,
+      "long_notional": 15323755.643881,
       "short_notional": 0.0
     },
     {
-      "price_low": 42102.29000000001,
-      "price_high": 42398.785,
-      "price_mid": 42250.537500000006,
-      "distance_pct": -28.749999999999993,
-      "long_notional": 118596.0,
+      "price_low": 42711.840000000004,
+      "price_high": 43008.45000000001,
+      "price_mid": 42860.145000000004,
+      "distance_pct": -27.749999999999993,
+      "long_notional": 10626934.61044,
       "short_notional": 0.0
     },
     {
-      "price_low": 42398.785,
-      "price_high": 42695.28,
-      "price_mid": 42547.0325,
-      "distance_pct": -28.249999999999996,
-      "long_notional": 15304227.427447,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 42695.28,
-      "price_high": 42991.775,
-      "price_mid": 42843.5275,
-      "distance_pct": -27.750000000000007,
-      "long_notional": 10499609.09344,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 42991.775,
-      "price_high": 43288.270000000004,
-      "price_mid": 43140.02250000001,
+      "price_low": 43008.45000000001,
+      "price_high": 43305.060000000005,
+      "price_mid": 43156.755000000005,
       "distance_pct": -27.24999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 43288.270000000004,
-      "price_high": 43584.765,
-      "price_mid": 43436.5175,
-      "distance_pct": -26.749999999999996,
-      "long_notional": 1478282.98287,
+      "price_low": 43305.060000000005,
+      "price_high": 43601.670000000006,
+      "price_mid": 43453.365000000005,
+      "distance_pct": -26.74999999999999,
+      "long_notional": 1477666.39959,
       "short_notional": 0.0
     },
     {
-      "price_low": 43584.765,
-      "price_high": 43881.26,
-      "price_mid": 43733.0125,
-      "distance_pct": -26.250000000000007,
-      "long_notional": 1658636.0,
+      "price_low": 43601.670000000006,
+      "price_high": 43898.28,
+      "price_mid": 43749.975000000006,
+      "distance_pct": -26.24999999999999,
+      "long_notional": 1660699.6,
       "short_notional": 0.0
     },
     {
-      "price_low": 43881.26,
-      "price_high": 44177.755000000005,
-      "price_mid": 44029.50750000001,
+      "price_low": 43898.28,
+      "price_high": 44194.89000000001,
+      "price_mid": 44046.58500000001,
       "distance_pct": -25.74999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 44177.755000000005,
-      "price_high": 44474.25,
-      "price_mid": 44326.0025,
-      "distance_pct": -25.249999999999993,
-      "long_notional": 49535.96048,
+      "price_low": 44194.89000000001,
+      "price_high": 44491.50000000001,
+      "price_mid": 44343.19500000001,
+      "distance_pct": -25.24999999999999,
+      "long_notional": 464278.78698,
       "short_notional": 0.0
     },
     {
-      "price_low": 44474.25,
-      "price_high": 44770.745,
-      "price_mid": 44622.4975,
-      "distance_pct": -24.750000000000004,
-      "long_notional": 2072920.0,
+      "price_low": 44491.50000000001,
+      "price_high": 44788.11,
+      "price_mid": 44639.80500000001,
+      "distance_pct": -24.749999999999986,
+      "long_notional": 1007522.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 44770.745,
-      "price_high": 45067.240000000005,
-      "price_mid": 44918.99250000001,
-      "distance_pct": -24.24999999999999,
-      "long_notional": 505976.52525,
+      "price_low": 44788.11,
+      "price_high": 45084.72,
+      "price_mid": 44936.415,
+      "distance_pct": -24.25,
+      "long_notional": 91221.30395,
       "short_notional": 0.0
     },
     {
-      "price_low": 45067.240000000005,
-      "price_high": 45363.735,
-      "price_mid": 45215.4875,
-      "distance_pct": -23.749999999999996,
-      "long_notional": 1777860.0,
+      "price_low": 45084.72,
+      "price_high": 45381.33,
+      "price_mid": 45233.025,
+      "distance_pct": -23.75,
+      "long_notional": 1777410.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 45363.735,
-      "price_high": 45660.23,
-      "price_mid": 45511.9825,
-      "distance_pct": -23.250000000000004,
-      "long_notional": 703325.0589,
+      "price_low": 45381.33,
+      "price_high": 45677.94,
+      "price_mid": 45529.635,
+      "distance_pct": -23.249999999999996,
+      "long_notional": 704021.630821,
       "short_notional": 0.0
     },
     {
-      "price_low": 45660.23,
-      "price_high": 45956.725000000006,
-      "price_mid": 45808.47750000001,
-      "distance_pct": -22.749999999999986,
-      "long_notional": 4202622.88112,
+      "price_low": 45677.94,
+      "price_high": 45974.55,
+      "price_mid": 45826.245,
+      "distance_pct": -22.749999999999996,
+      "long_notional": 4206171.43462,
       "short_notional": 0.0
     },
     {
-      "price_low": 45956.725000000006,
-      "price_high": 46253.22,
-      "price_mid": 46104.9725,
+      "price_low": 45974.55,
+      "price_high": 46271.16,
+      "price_mid": 46122.855,
       "distance_pct": -22.249999999999996,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 46253.22,
-      "price_high": 46549.715000000004,
-      "price_mid": 46401.4675,
-      "distance_pct": -21.750000000000004,
+      "price_low": 46271.16,
+      "price_high": 46567.770000000004,
+      "price_mid": 46419.465000000004,
+      "distance_pct": -21.749999999999993,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 46549.715000000004,
-      "price_high": 46846.21000000001,
-      "price_mid": 46697.96250000001,
-      "distance_pct": -21.249999999999986,
+      "price_low": 46567.770000000004,
+      "price_high": 46864.380000000005,
+      "price_mid": 46716.075000000004,
+      "distance_pct": -21.249999999999993,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 46846.21000000001,
-      "price_high": 47142.705,
-      "price_mid": 46994.457500000004,
-      "distance_pct": -20.749999999999993,
+      "price_low": 46864.380000000005,
+      "price_high": 47160.990000000005,
+      "price_mid": 47012.685000000005,
+      "distance_pct": -20.74999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 47142.705,
-      "price_high": 47439.2,
-      "price_mid": 47290.9525,
-      "distance_pct": -20.25,
-      "long_notional": 9928489.14126,
+      "price_low": 47160.990000000005,
+      "price_high": 47457.600000000006,
+      "price_mid": 47309.295000000006,
+      "distance_pct": -20.24999999999999,
+      "long_notional": 9933921.187339999,
       "short_notional": 0.0
     },
     {
-      "price_low": 47439.2,
-      "price_high": 47735.695,
-      "price_mid": 47587.447499999995,
-      "distance_pct": -19.75000000000001,
-      "long_notional": 40002.85432,
+      "price_low": 47457.600000000006,
+      "price_high": 47754.21000000001,
+      "price_mid": 47605.905000000006,
+      "distance_pct": -19.74999999999999,
+      "long_notional": 39994.07984,
       "short_notional": 0.0
     },
     {
-      "price_low": 47735.695,
-      "price_high": 48032.19,
-      "price_mid": 47883.942500000005,
-      "distance_pct": -19.249999999999993,
+      "price_low": 47754.21000000001,
+      "price_high": 48050.82000000001,
+      "price_mid": 47902.51500000001,
+      "distance_pct": -19.24999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 48032.19,
-      "price_high": 48328.685000000005,
-      "price_mid": 48180.4375,
-      "distance_pct": -18.75,
-      "long_notional": 1255016.3175,
+      "price_low": 48050.82000000001,
+      "price_high": 48347.43000000001,
+      "price_mid": 48199.12500000001,
+      "distance_pct": -18.74999999999999,
+      "long_notional": 1256759.572233,
       "short_notional": 0.0
     },
     {
-      "price_low": 48328.685000000005,
-      "price_high": 48625.18000000001,
-      "price_mid": 48476.93250000001,
-      "distance_pct": -18.249999999999982,
+      "price_low": 48347.43000000001,
+      "price_high": 48644.04000000001,
+      "price_mid": 48495.73500000001,
+      "distance_pct": -18.249999999999986,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 48625.18000000001,
-      "price_high": 48921.675,
-      "price_mid": 48773.427500000005,
-      "distance_pct": -17.74999999999999,
+      "price_low": 48644.04000000001,
+      "price_high": 48940.65000000001,
+      "price_mid": 48792.34500000001,
+      "distance_pct": -17.749999999999986,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 48921.675,
-      "price_high": 49218.17,
-      "price_mid": 49069.9225,
-      "distance_pct": -17.25,
-      "long_notional": 237116.0,
+      "price_low": 48940.65000000001,
+      "price_high": 49237.26000000001,
+      "price_mid": 49088.95500000001,
+      "distance_pct": -17.249999999999986,
+      "long_notional": 236872.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 49218.17,
-      "price_high": 49514.66500000001,
-      "price_mid": 49366.4175,
-      "distance_pct": -16.749999999999996,
-      "long_notional": 29624.0,
+      "price_low": 49237.26000000001,
+      "price_high": 49533.87000000001,
+      "price_mid": 49385.56500000001,
+      "distance_pct": -16.749999999999986,
+      "long_notional": 130622.557256,
       "short_notional": 0.0
     },
     {
-      "price_low": 49514.66500000001,
-      "price_high": 49811.16,
-      "price_mid": 49662.912500000006,
-      "distance_pct": -16.24999999999999,
-      "long_notional": 101025.11664,
+      "price_low": 49533.87000000001,
+      "price_high": 49830.48000000001,
+      "price_mid": 49682.17500000001,
+      "distance_pct": -16.249999999999982,
+      "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 49811.16,
-      "price_high": 50107.655,
-      "price_mid": 49959.4075,
-      "distance_pct": -15.749999999999996,
-      "long_notional": 56950.98516,
+      "price_low": 49830.48000000001,
+      "price_high": 50127.090000000004,
+      "price_mid": 49978.785,
+      "distance_pct": -15.749999999999995,
+      "long_notional": 56882.79534,
       "short_notional": 0.0
     },
     {
-      "price_low": 50107.655,
-      "price_high": 50404.15,
-      "price_mid": 50255.9025,
-      "distance_pct": -15.250000000000005,
-      "long_notional": 627467.324265,
+      "price_low": 50127.090000000004,
+      "price_high": 50423.70000000001,
+      "price_mid": 50275.395000000004,
+      "distance_pct": -15.249999999999995,
+      "long_notional": 627456.144285,
       "short_notional": 0.0
     },
     {
-      "price_low": 50404.15,
-      "price_high": 50700.645000000004,
-      "price_mid": 50552.39750000001,
-      "distance_pct": -14.749999999999988,
-      "long_notional": 218115.56886,
+      "price_low": 50423.70000000001,
+      "price_high": 50720.310000000005,
+      "price_mid": 50572.005000000005,
+      "distance_pct": -14.749999999999991,
+      "long_notional": 2604086.9136099997,
       "short_notional": 0.0
     },
     {
-      "price_low": 50700.645000000004,
-      "price_high": 50997.14,
-      "price_mid": 50848.8925,
-      "distance_pct": -14.249999999999996,
-      "long_notional": 306757.215609,
+      "price_low": 50720.310000000005,
+      "price_high": 51016.920000000006,
+      "price_mid": 50868.615000000005,
+      "distance_pct": -14.249999999999991,
+      "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 50997.14,
-      "price_high": 51293.635,
-      "price_mid": 51145.3875,
-      "distance_pct": -13.750000000000004,
-      "long_notional": 6618323.10936,
+      "price_low": 51016.920000000006,
+      "price_high": 51313.530000000006,
+      "price_mid": 51165.225000000006,
+      "distance_pct": -13.74999999999999,
+      "long_notional": 4238718.9048,
       "short_notional": 0.0
     },
     {
-      "price_low": 51293.635,
-      "price_high": 51590.130000000005,
-      "price_mid": 51441.88250000001,
+      "price_low": 51313.530000000006,
+      "price_high": 51610.14000000001,
+      "price_mid": 51461.83500000001,
       "distance_pct": -13.24999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 51590.130000000005,
-      "price_high": 51886.625,
-      "price_mid": 51738.3775,
-      "distance_pct": -12.749999999999998,
+      "price_low": 51610.14000000001,
+      "price_high": 51906.75000000001,
+      "price_mid": 51758.44500000001,
+      "distance_pct": -12.74999999999999,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 51886.625,
-      "price_high": 52183.12000000001,
-      "price_mid": 52034.872500000005,
-      "distance_pct": -12.249999999999991,
-      "long_notional": 6072979.75328,
+      "price_low": 51906.75000000001,
+      "price_high": 52203.36,
+      "price_mid": 52055.05500000001,
+      "distance_pct": -12.249999999999988,
+      "long_notional": 6079972.174674,
       "short_notional": 0.0
     },
     {
-      "price_low": 52183.12000000001,
-      "price_high": 52479.615000000005,
-      "price_mid": 52331.36750000001,
-      "distance_pct": -11.749999999999988,
-      "long_notional": 236161.6081,
+      "price_low": 52203.36,
+      "price_high": 52499.97,
+      "price_mid": 52351.665,
+      "distance_pct": -11.749999999999998,
+      "long_notional": 235942.4936,
       "short_notional": 0.0
     },
     {
-      "price_low": 52479.615000000005,
-      "price_high": 52776.11,
-      "price_mid": 52627.8625,
-      "distance_pct": -11.249999999999995,
-      "long_notional": 126470.44158,
+      "price_low": 52499.97,
+      "price_high": 52796.58000000001,
+      "price_mid": 52648.27500000001,
+      "distance_pct": -11.249999999999986,
+      "long_notional": 126444.8325,
       "short_notional": 0.0
     },
     {
-      "price_low": 52776.11,
-      "price_high": 53072.605,
-      "price_mid": 52924.3575,
-      "distance_pct": -10.750000000000002,
-      "long_notional": 554864.66192,
+      "price_low": 52796.58000000001,
+      "price_high": 53093.19,
+      "price_mid": 52944.88500000001,
+      "distance_pct": -10.749999999999984,
+      "long_notional": 958071.21019,
       "short_notional": 0.0
     },
     {
-      "price_low": 53072.605,
-      "price_high": 53369.100000000006,
-      "price_mid": 53220.85250000001,
-      "distance_pct": -10.249999999999988,
+      "price_low": 53093.19,
+      "price_high": 53389.8,
+      "price_mid": 53241.495,
+      "distance_pct": -10.249999999999995,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 53369.100000000006,
-      "price_high": 53665.595,
-      "price_mid": 53517.3475,
+      "price_low": 53389.8,
+      "price_high": 53686.41,
+      "price_mid": 53538.105,
       "distance_pct": -9.749999999999995,
-      "long_notional": 1617019.9162,
+      "long_notional": 1619011.85771,
       "short_notional": 0.0
     },
     {
-      "price_low": 53665.595,
-      "price_high": 53962.090000000004,
-      "price_mid": 53813.8425,
-      "distance_pct": -9.250000000000002,
-      "long_notional": 2931981.70751,
+      "price_low": 53686.41,
+      "price_high": 53983.020000000004,
+      "price_mid": 53834.715000000004,
+      "distance_pct": -9.249999999999993,
+      "long_notional": 2931572.03356,
       "short_notional": 0.0
     },
     {
-      "price_low": 53962.090000000004,
-      "price_high": 54258.58500000001,
-      "price_mid": 54110.33750000001,
-      "distance_pct": -8.749999999999986,
-      "long_notional": 2029032.47562,
+      "price_low": 53983.020000000004,
+      "price_high": 54279.630000000005,
+      "price_mid": 54131.325000000004,
+      "distance_pct": -8.749999999999993,
+      "long_notional": 2031326.7928,
       "short_notional": 0.0
     },
     {
-      "price_low": 54258.58500000001,
-      "price_high": 54555.08,
-      "price_mid": 54406.832500000004,
+      "price_low": 54279.630000000005,
+      "price_high": 54576.240000000005,
+      "price_mid": 54427.935000000005,
       "distance_pct": -8.249999999999993,
-      "long_notional": 9416577.0,
+      "long_notional": 9423660.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 54555.08,
-      "price_high": 54851.575,
-      "price_mid": 54703.3275,
-      "distance_pct": -7.750000000000002,
-      "long_notional": 0.0,
+      "price_low": 54576.240000000005,
+      "price_high": 54872.850000000006,
+      "price_mid": 54724.545000000006,
+      "distance_pct": -7.74999999999999,
+      "long_notional": 296650.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 54851.575,
-      "price_high": 55148.07000000001,
-      "price_mid": 54999.8225,
-      "distance_pct": -7.2499999999999964,
-      "long_notional": 0.0,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 55148.07000000001,
-      "price_high": 55444.565,
-      "price_mid": 55296.317500000005,
-      "distance_pct": -6.749999999999992,
-      "long_notional": 49791.38395,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 55444.565,
-      "price_high": 55741.060000000005,
-      "price_mid": 55592.8125,
-      "distance_pct": -6.25,
-      "long_notional": 8024100.82272,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 55741.060000000005,
-      "price_high": 56037.55500000001,
-      "price_mid": 55889.30750000001,
-      "distance_pct": -5.749999999999984,
-      "long_notional": 1199187.23688,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 56037.55500000001,
-      "price_high": 56334.05,
-      "price_mid": 56185.802500000005,
-      "distance_pct": -5.249999999999991,
-      "long_notional": 7520073.26148,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 56334.05,
-      "price_high": 56630.545,
-      "price_mid": 56482.2975,
-      "distance_pct": -4.749999999999999,
-      "long_notional": 15649728.0,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 56630.545,
-      "price_high": 56927.04000000001,
-      "price_mid": 56778.7925,
-      "distance_pct": -4.249999999999995,
-      "long_notional": 7953118.11407,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 56927.04000000001,
-      "price_high": 57223.535,
-      "price_mid": 57075.287500000006,
-      "distance_pct": -3.7499999999999902,
-      "long_notional": 28274014.566724,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 57223.535,
-      "price_high": 57520.03,
-      "price_mid": 57371.7825,
-      "distance_pct": -3.2499999999999982,
-      "long_notional": 1713788.89447,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 57520.03,
-      "price_high": 57816.52500000001,
-      "price_mid": 57668.277500000004,
-      "distance_pct": -2.749999999999994,
-      "long_notional": 6930183.004039,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 57816.52500000001,
-      "price_high": 58113.020000000004,
-      "price_mid": 57964.77250000001,
-      "distance_pct": -2.2499999999999893,
-      "long_notional": 1642542.75661,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 58113.020000000004,
-      "price_high": 58409.515,
-      "price_mid": 58261.2675,
-      "distance_pct": -1.7499999999999971,
-      "long_notional": 443716.15418,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 58409.515,
-      "price_high": 58706.01000000001,
-      "price_mid": 58557.762500000004,
-      "distance_pct": -1.2499999999999927,
-      "long_notional": 6984005.068379,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 58706.01000000001,
-      "price_high": 59002.505000000005,
-      "price_mid": 58854.25750000001,
-      "distance_pct": -0.7499999999999882,
-      "long_notional": 1636345.7468499998,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 59002.505000000005,
-      "price_high": 59299.0,
-      "price_mid": 59150.7525,
-      "distance_pct": -0.24999999999999606,
-      "long_notional": 1788529.3796,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 59299.0,
-      "price_high": 59595.49500000001,
-      "price_mid": 59447.247500000005,
-      "distance_pct": 0.2500000000000083,
+      "price_low": 54872.850000000006,
+      "price_high": 55169.46000000001,
+      "price_mid": 55021.155000000006,
+      "distance_pct": -7.249999999999989,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 59595.49500000001,
-      "price_high": 59891.990000000005,
-      "price_mid": 59743.74250000001,
-      "distance_pct": 0.7500000000000128,
+      "price_low": 55169.46000000001,
+      "price_high": 55466.07000000001,
+      "price_mid": 55317.76500000001,
+      "distance_pct": -6.749999999999989,
+      "long_notional": 49856.08628,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 55466.07000000001,
+      "price_high": 55762.68000000001,
+      "price_mid": 55614.37500000001,
+      "distance_pct": -6.249999999999988,
+      "long_notional": 8026999.08904,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 55762.68000000001,
+      "price_high": 56059.29000000001,
+      "price_mid": 55910.98500000001,
+      "distance_pct": -5.749999999999987,
+      "long_notional": 1200693.07928,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 56059.29000000001,
+      "price_high": 56355.90000000001,
+      "price_mid": 56207.59500000001,
+      "distance_pct": -5.249999999999986,
+      "long_notional": 7713707.54472,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 56355.90000000001,
+      "price_high": 56652.51000000001,
+      "price_mid": 56504.20500000001,
+      "distance_pct": -4.749999999999985,
+      "long_notional": 15713528.54676,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 56652.51000000001,
+      "price_high": 56949.12,
+      "price_mid": 56800.815,
+      "distance_pct": -4.2499999999999964,
+      "long_notional": 7962672.3385,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 56949.12,
+      "price_high": 57245.73000000001,
+      "price_mid": 57097.425,
+      "distance_pct": -3.749999999999995,
+      "long_notional": 28308426.48676,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 57245.73000000001,
+      "price_high": 57542.340000000004,
+      "price_mid": 57394.035,
+      "distance_pct": -3.249999999999994,
+      "long_notional": 1712642.72759,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 57542.340000000004,
+      "price_high": 57838.950000000004,
+      "price_mid": 57690.645000000004,
+      "distance_pct": -2.749999999999993,
+      "long_notional": 8487789.499374,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 57838.950000000004,
+      "price_high": 58135.560000000005,
+      "price_mid": 57987.255000000005,
+      "distance_pct": -2.2499999999999925,
+      "long_notional": 624097.77214,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 58135.560000000005,
+      "price_high": 58432.170000000006,
+      "price_mid": 58283.865000000005,
+      "distance_pct": -1.7499999999999911,
+      "long_notional": 44719.674693,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 58432.170000000006,
+      "price_high": 58728.780000000006,
+      "price_mid": 58580.475000000006,
+      "distance_pct": -1.2499999999999902,
+      "long_notional": 6988021.168168,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 58728.780000000006,
+      "price_high": 59025.39000000001,
+      "price_mid": 58877.08500000001,
+      "distance_pct": -0.7499999999999892,
+      "long_notional": 1825781.24725,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 59025.39000000001,
+      "price_high": 59322.00000000001,
+      "price_mid": 59173.69500000001,
+      "distance_pct": -0.2499999999999882,
+      "long_notional": 1601805.734004,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 59322.00000000001,
+      "price_high": 59618.61000000001,
+      "price_mid": 59470.30500000001,
+      "distance_pct": 0.25000000000001277,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 59891.990000000005,
-      "price_high": 60188.485,
-      "price_mid": 60040.2375,
-      "distance_pct": 1.2500000000000049,
-      "long_notional": 0.0,
-      "short_notional": 210754.07809999998
-    },
-    {
-      "price_low": 60188.485,
-      "price_high": 60484.98000000001,
-      "price_mid": 60336.732500000006,
-      "distance_pct": 1.750000000000009,
-      "long_notional": 0.0,
-      "short_notional": 89159372.119585
-    },
-    {
-      "price_low": 60484.98000000001,
-      "price_high": 60781.475000000006,
-      "price_mid": 60633.22750000001,
-      "distance_pct": 2.2500000000000138,
-      "long_notional": 0.0,
-      "short_notional": 476006.05874
-    },
-    {
-      "price_low": 60781.475000000006,
-      "price_high": 61077.97,
-      "price_mid": 60929.7225,
-      "distance_pct": 2.7500000000000058,
-      "long_notional": 0.0,
-      "short_notional": 1813327.78678
-    },
-    {
-      "price_low": 61077.97,
-      "price_high": 61374.465,
-      "price_mid": 61226.2175,
-      "distance_pct": 3.2499999999999982,
-      "long_notional": 0.0,
-      "short_notional": 5564487.459879
-    },
-    {
-      "price_low": 61374.465,
-      "price_high": 61670.96000000001,
-      "price_mid": 61522.7125,
-      "distance_pct": 3.7500000000000027,
-      "long_notional": 0.0,
-      "short_notional": 2693659.80307
-    },
-    {
-      "price_low": 61670.96000000001,
-      "price_high": 61967.455,
-      "price_mid": 61819.207500000004,
-      "distance_pct": 4.250000000000006,
-      "long_notional": 0.0,
-      "short_notional": 1717497.66272
-    },
-    {
-      "price_low": 61967.455,
-      "price_high": 62263.95,
-      "price_mid": 62115.7025,
-      "distance_pct": 4.749999999999999,
-      "long_notional": 0.0,
-      "short_notional": 1052544.53987
-    },
-    {
-      "price_low": 62263.95,
-      "price_high": 62560.44500000001,
-      "price_mid": 62412.1975,
-      "distance_pct": 5.2500000000000036,
-      "long_notional": 0.0,
-      "short_notional": 659892.33944
-    },
-    {
-      "price_low": 62560.44500000001,
-      "price_high": 62856.94,
-      "price_mid": 62708.692500000005,
-      "distance_pct": 5.750000000000008,
-      "long_notional": 0.0,
-      "short_notional": 4730164.880279
-    },
-    {
-      "price_low": 62856.94,
-      "price_high": 63153.435,
-      "price_mid": 63005.1875,
-      "distance_pct": 6.25,
-      "long_notional": 0.0,
-      "short_notional": 4671671.0102
-    },
-    {
-      "price_low": 63153.435,
-      "price_high": 63449.93000000001,
-      "price_mid": 63301.6825,
-      "distance_pct": 6.750000000000004,
-      "long_notional": 0.0,
-      "short_notional": 3259300.0
-    },
-    {
-      "price_low": 63449.93000000001,
-      "price_high": 63746.425,
-      "price_mid": 63598.177500000005,
-      "distance_pct": 7.250000000000009,
-      "long_notional": 0.0,
-      "short_notional": 2421360.35966
-    },
-    {
-      "price_low": 63746.425,
-      "price_high": 64042.92,
-      "price_mid": 63894.6725,
-      "distance_pct": 7.750000000000002,
-      "long_notional": 0.0,
-      "short_notional": 770496.0
-    },
-    {
-      "price_low": 64042.92,
-      "price_high": 64339.41499999999,
-      "price_mid": 64191.167499999996,
-      "distance_pct": 8.249999999999993,
-      "long_notional": 0.0,
-      "short_notional": 474120.0
-    },
-    {
-      "price_low": 64339.41499999999,
-      "price_high": 64635.91,
-      "price_mid": 64487.6625,
-      "distance_pct": 8.749999999999998,
-      "long_notional": 0.0,
-      "short_notional": 62689620.272926
-    },
-    {
-      "price_low": 64635.91,
-      "price_high": 64932.40500000001,
-      "price_mid": 64784.15750000001,
-      "distance_pct": 9.250000000000014,
-      "long_notional": 0.0,
-      "short_notional": 106639.2
-    },
-    {
-      "price_low": 64932.40500000001,
-      "price_high": 65228.90000000001,
-      "price_mid": 65080.65250000001,
-      "distance_pct": 9.750000000000018,
-      "long_notional": 0.0,
-      "short_notional": 1540760.0
-    },
-    {
-      "price_low": 65228.90000000001,
-      "price_high": 65525.395000000004,
-      "price_mid": 65377.14750000001,
-      "distance_pct": 10.25000000000001,
-      "long_notional": 0.0,
-      "short_notional": 4564158.639963
-    },
-    {
-      "price_low": 65525.395000000004,
-      "price_high": 65821.89,
-      "price_mid": 65673.6425,
-      "distance_pct": 10.750000000000002,
-      "long_notional": 0.0,
-      "short_notional": 29629.5
-    },
-    {
-      "price_low": 65821.89,
-      "price_high": 66118.38500000001,
-      "price_mid": 65970.13750000001,
-      "distance_pct": 11.25000000000002,
-      "long_notional": 0.0,
-      "short_notional": 3638569.244012
-    },
-    {
-      "price_low": 66118.38500000001,
-      "price_high": 66414.88,
-      "price_mid": 66266.6325,
-      "distance_pct": 11.750000000000012,
-      "long_notional": 0.0,
-      "short_notional": 903876.73854
-    },
-    {
-      "price_low": 66414.88,
-      "price_high": 66711.375,
-      "price_mid": 66563.1275,
-      "distance_pct": 12.250000000000004,
-      "long_notional": 0.0,
-      "short_notional": 393729.49445
-    },
-    {
-      "price_low": 66711.375,
-      "price_high": 67007.87000000001,
-      "price_mid": 66859.6225,
-      "distance_pct": 12.749999999999998,
-      "long_notional": 0.0,
-      "short_notional": 1481325.0
-    },
-    {
-      "price_low": 67007.87000000001,
-      "price_high": 67304.365,
-      "price_mid": 67156.11750000001,
-      "distance_pct": 13.250000000000012,
+      "price_low": 59618.61000000001,
+      "price_high": 59915.22000000001,
+      "price_mid": 59766.91500000001,
+      "distance_pct": 0.7500000000000138,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 67304.365,
-      "price_high": 67600.86,
-      "price_mid": 67452.6125,
-      "distance_pct": 13.750000000000004,
+      "price_low": 59915.22000000001,
+      "price_high": 60211.83000000001,
+      "price_mid": 60063.52500000001,
+      "distance_pct": 1.2500000000000147,
       "long_notional": 0.0,
-      "short_notional": 3614250.0
+      "short_notional": 210736.459099
     },
     {
-      "price_low": 67600.86,
-      "price_high": 67897.35500000001,
-      "price_mid": 67749.10750000001,
-      "distance_pct": 14.250000000000021,
+      "price_low": 60211.83000000001,
+      "price_high": 60508.44000000001,
+      "price_mid": 60360.13500000001,
+      "distance_pct": 1.7500000000000158,
       "long_notional": 0.0,
-      "short_notional": 888667.0
+      "short_notional": 89192828.019883
     },
     {
-      "price_low": 67897.35500000001,
-      "price_high": 68193.85,
-      "price_mid": 68045.60250000001,
-      "distance_pct": 14.750000000000012,
+      "price_low": 60508.44000000001,
+      "price_high": 60805.05000000001,
+      "price_mid": 60656.74500000001,
+      "distance_pct": 2.2500000000000164,
       "long_notional": 0.0,
-      "short_notional": 3921508.43112
+      "short_notional": 882569.11678
     },
     {
-      "price_low": 68193.85,
-      "price_high": 68490.345,
-      "price_mid": 68342.0975,
-      "distance_pct": 15.250000000000005,
+      "price_low": 60805.05000000001,
+      "price_high": 61101.66,
+      "price_mid": 60953.35500000001,
+      "distance_pct": 2.7500000000000178,
       "long_notional": 0.0,
-      "short_notional": 62057.20998
+      "short_notional": 1408575.9295
     },
     {
-      "price_low": 68490.345,
-      "price_high": 68786.84,
-      "price_mid": 68638.5925,
-      "distance_pct": 15.749999999999996,
+      "price_low": 61101.66,
+      "price_high": 61398.270000000004,
+      "price_mid": 61249.965000000004,
+      "distance_pct": 3.250000000000006,
       "long_notional": 0.0,
-      "short_notional": 758325.9234
+      "short_notional": 5481966.863617
     },
     {
-      "price_low": 68786.84,
-      "price_high": 69083.335,
-      "price_mid": 68935.0875,
-      "distance_pct": 16.24999999999999,
+      "price_low": 61398.270000000004,
+      "price_high": 61694.880000000005,
+      "price_mid": 61546.575000000004,
+      "distance_pct": 3.7500000000000075,
       "long_notional": 0.0,
-      "short_notional": 1318837.53822
+      "short_notional": 2694308.1996400002
     },
     {
-      "price_low": 69083.335,
-      "price_high": 69379.83,
-      "price_mid": 69231.5825,
-      "distance_pct": 16.750000000000007,
+      "price_low": 61694.880000000005,
+      "price_high": 61991.49000000001,
+      "price_mid": 61843.18500000001,
+      "distance_pct": 4.25000000000002,
       "long_notional": 0.0,
-      "short_notional": 10642961.57232
+      "short_notional": 1718105.710738
     },
     {
-      "price_low": 69379.83,
-      "price_high": 69676.325,
-      "price_mid": 69528.0775,
-      "distance_pct": 17.25,
+      "price_low": 61991.49000000001,
+      "price_high": 62288.10000000001,
+      "price_mid": 62139.79500000001,
+      "distance_pct": 4.750000000000021,
       "long_notional": 0.0,
-      "short_notional": 888945.0
+      "short_notional": 1052800.1450140001
     },
     {
-      "price_low": 69676.325,
-      "price_high": 69972.82,
-      "price_mid": 69824.57250000001,
-      "distance_pct": 17.750000000000014,
+      "price_low": 62288.10000000001,
+      "price_high": 62584.71000000001,
+      "price_mid": 62436.40500000001,
+      "distance_pct": 5.250000000000023,
       "long_notional": 0.0,
-      "short_notional": 325990.5
+      "short_notional": 659768.18908
     },
     {
-      "price_low": 69972.82,
-      "price_high": 70269.315,
-      "price_mid": 70121.0675,
-      "distance_pct": 18.250000000000007,
+      "price_low": 62584.71000000001,
+      "price_high": 62881.32000000001,
+      "price_mid": 62733.01500000001,
+      "distance_pct": 5.7500000000000115,
       "long_notional": 0.0,
-      "short_notional": 2963200.0
+      "short_notional": 4732247.076035
     },
     {
-      "price_low": 70269.315,
-      "price_high": 70565.81,
-      "price_mid": 70417.5625,
+      "price_low": 62881.32000000001,
+      "price_high": 63177.93000000001,
+      "price_mid": 63029.62500000001,
+      "distance_pct": 6.250000000000012,
+      "long_notional": 0.0,
+      "short_notional": 4674011.47744
+    },
+    {
+      "price_low": 63177.93000000001,
+      "price_high": 63474.54000000001,
+      "price_mid": 63326.23500000001,
+      "distance_pct": 6.750000000000013,
+      "long_notional": 0.0,
+      "short_notional": 4877321.6394919995
+    },
+    {
+      "price_low": 63474.54000000001,
+      "price_high": 63771.15000000001,
+      "price_mid": 63622.84500000001,
+      "distance_pct": 7.250000000000015,
+      "long_notional": 0.0,
+      "short_notional": 511894.0904
+    },
+    {
+      "price_low": 63771.15000000001,
+      "price_high": 64067.76,
+      "price_mid": 63919.455,
+      "distance_pct": 7.750000000000003,
+      "long_notional": 0.0,
+      "short_notional": 770201.0
+    },
+    {
+      "price_low": 64067.76,
+      "price_high": 64364.37,
+      "price_mid": 64216.065,
+      "distance_pct": 8.250000000000005,
+      "long_notional": 0.0,
+      "short_notional": 473992.0
+    },
+    {
+      "price_low": 64364.37,
+      "price_high": 64660.98000000001,
+      "price_mid": 64512.675,
+      "distance_pct": 8.750000000000005,
+      "long_notional": 0.0,
+      "short_notional": 62697034.11208
+    },
+    {
+      "price_low": 64660.98000000001,
+      "price_high": 64957.59000000001,
+      "price_mid": 64809.28500000001,
+      "distance_pct": 9.250000000000018,
+      "long_notional": 0.0,
+      "short_notional": 106693.2
+    },
+    {
+      "price_low": 64957.59000000001,
+      "price_high": 65254.20000000001,
+      "price_mid": 65105.89500000001,
+      "distance_pct": 9.75000000000002,
+      "long_notional": 0.0,
+      "short_notional": 1542736.0
+    },
+    {
+      "price_low": 65254.20000000001,
+      "price_high": 65550.81,
+      "price_mid": 65402.505000000005,
+      "distance_pct": 10.250000000000007,
+      "long_notional": 0.0,
+      "short_notional": 4568662.61953
+    },
+    {
+      "price_low": 65550.81,
+      "price_high": 65847.42000000001,
+      "price_mid": 65699.115,
+      "distance_pct": 10.750000000000009,
+      "long_notional": 0.0,
+      "short_notional": 354463.561927
+    },
+    {
+      "price_low": 65847.42000000001,
+      "price_high": 66144.03,
+      "price_mid": 65995.725,
+      "distance_pct": 11.25000000000001,
+      "long_notional": 0.0,
+      "short_notional": 3314083.63512
+    },
+    {
+      "price_low": 66144.03,
+      "price_high": 66440.64000000001,
+      "price_mid": 66292.335,
+      "distance_pct": 11.75000000000001,
+      "long_notional": 0.0,
+      "short_notional": 905128.37763
+    },
+    {
+      "price_low": 66440.64000000001,
+      "price_high": 66737.25,
+      "price_mid": 66588.945,
+      "distance_pct": 12.250000000000012,
+      "long_notional": 0.0,
+      "short_notional": 393804.49496000004
+    },
+    {
+      "price_low": 66737.25,
+      "price_high": 67033.86000000002,
+      "price_mid": 66885.55500000001,
+      "distance_pct": 12.750000000000014,
+      "long_notional": 0.0,
+      "short_notional": 1483000.0
+    },
+    {
+      "price_low": 67033.86000000002,
+      "price_high": 67330.47,
+      "price_mid": 67182.16500000001,
+      "distance_pct": 13.250000000000014,
+      "long_notional": 0.0,
+      "short_notional": 3619496.0
+    },
+    {
+      "price_low": 67330.47,
+      "price_high": 67627.08000000002,
+      "price_mid": 67478.77500000001,
+      "distance_pct": 13.750000000000014,
+      "long_notional": 0.0,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 67627.08000000002,
+      "price_high": 67923.69,
+      "price_mid": 67775.38500000001,
+      "distance_pct": 14.250000000000016,
+      "long_notional": 0.0,
+      "short_notional": 888560.0
+    },
+    {
+      "price_low": 67923.69,
+      "price_high": 68220.30000000002,
+      "price_mid": 68071.99500000001,
+      "distance_pct": 14.750000000000016,
+      "long_notional": 0.0,
+      "short_notional": 3985272.33824
+    },
+    {
+      "price_low": 68220.30000000002,
+      "price_high": 68516.91,
+      "price_mid": 68368.60500000001,
+      "distance_pct": 15.250000000000016,
+      "long_notional": 0.0,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 68516.91,
+      "price_high": 68813.52,
+      "price_mid": 68665.215,
+      "distance_pct": 15.749999999999995,
+      "long_notional": 0.0,
+      "short_notional": 759298.46424
+    },
+    {
+      "price_low": 68813.52,
+      "price_high": 69110.13,
+      "price_mid": 68961.82500000001,
+      "distance_pct": 16.25000000000002,
+      "long_notional": 0.0,
+      "short_notional": 1318409.27172
+    },
+    {
+      "price_low": 69110.13,
+      "price_high": 69406.74000000002,
+      "price_mid": 69258.43500000001,
+      "distance_pct": 16.75000000000002,
+      "long_notional": 0.0,
+      "short_notional": 11545363.18848
+    },
+    {
+      "price_low": 69406.74000000002,
+      "price_high": 69703.35,
+      "price_mid": 69555.04500000001,
+      "distance_pct": 17.25000000000002,
+      "long_notional": 0.0,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 69703.35,
+      "price_high": 69999.96000000002,
+      "price_mid": 69851.65500000001,
+      "distance_pct": 17.75000000000002,
+      "long_notional": 0.0,
+      "short_notional": 325776.0
+    },
+    {
+      "price_low": 69999.96000000002,
+      "price_high": 70296.57,
+      "price_mid": 70148.26500000001,
+      "distance_pct": 18.250000000000025,
+      "long_notional": 0.0,
+      "short_notional": 2962600.0
+    },
+    {
+      "price_low": 70296.57,
+      "price_high": 70593.18000000001,
+      "price_mid": 70444.875,
       "distance_pct": 18.75,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 70565.81,
-      "price_high": 70862.30500000001,
-      "price_mid": 70714.0575,
-      "distance_pct": 19.249999999999993,
+      "price_low": 70593.18000000001,
+      "price_high": 70889.79000000001,
+      "price_mid": 70741.48500000002,
+      "distance_pct": 19.250000000000025,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 70862.30500000001,
-      "price_high": 71158.8,
-      "price_mid": 71010.5525,
-      "distance_pct": 19.75000000000001,
+      "price_low": 70889.79000000001,
+      "price_high": 71186.40000000001,
+      "price_mid": 71038.095,
+      "distance_pct": 19.75,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 71158.8,
-      "price_high": 71455.295,
-      "price_mid": 71307.0475,
-      "distance_pct": 20.25,
+      "price_low": 71186.40000000001,
+      "price_high": 71483.01000000001,
+      "price_mid": 71334.70500000002,
+      "distance_pct": 20.250000000000025,
       "long_notional": 0.0,
-      "short_notional": 5885991.28805
+      "short_notional": 5880756.284700001
     },
     {
-      "price_low": 71455.295,
-      "price_high": 71751.79,
-      "price_mid": 71603.5425,
-      "distance_pct": 20.749999999999993,
+      "price_low": 71483.01000000001,
+      "price_high": 71779.62,
+      "price_mid": 71631.315,
+      "distance_pct": 20.750000000000004,
       "long_notional": 0.0,
-      "short_notional": 823938.0252
+      "short_notional": 823604.3964
     },
     {
-      "price_low": 71751.79,
-      "price_high": 72048.285,
-      "price_mid": 71900.0375,
-      "distance_pct": 21.25000000000001,
-      "long_notional": 0.0,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 72048.285,
-      "price_high": 72344.78000000001,
-      "price_mid": 72196.5325,
-      "distance_pct": 21.750000000000004,
-      "long_notional": 0.0,
-      "short_notional": 17445862.56816
-    },
-    {
-      "price_low": 72344.78000000001,
-      "price_high": 72641.27500000001,
-      "price_mid": 72493.02750000001,
-      "distance_pct": 22.25000000000002,
+      "price_low": 71779.62,
+      "price_high": 72076.23000000001,
+      "price_mid": 71927.925,
+      "distance_pct": 21.250000000000004,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 72641.27500000001,
-      "price_high": 72937.77,
-      "price_mid": 72789.5225,
+      "price_low": 72076.23000000001,
+      "price_high": 72372.84000000001,
+      "price_mid": 72224.535,
+      "distance_pct": 21.750000000000007,
+      "long_notional": 0.0,
+      "short_notional": 17439975.35856
+    },
+    {
+      "price_low": 72372.84000000001,
+      "price_high": 72669.45000000001,
+      "price_mid": 72521.14500000002,
+      "distance_pct": 22.250000000000032,
+      "long_notional": 0.0,
+      "short_notional": 4153520.0
+    },
+    {
+      "price_low": 72669.45000000001,
+      "price_high": 72966.06000000001,
+      "price_mid": 72817.755,
       "distance_pct": 22.75000000000001,
       "long_notional": 0.0,
-      "short_notional": 84744.66
+      "short_notional": 84727.5
     },
     {
-      "price_low": 72937.77,
-      "price_high": 73234.265,
-      "price_mid": 73086.0175,
-      "distance_pct": 23.250000000000004,
+      "price_low": 72966.06000000001,
+      "price_high": 73262.67000000001,
+      "price_mid": 73114.36500000002,
+      "distance_pct": 23.250000000000036,
       "long_notional": 0.0,
-      "short_notional": 5734181.217863
+      "short_notional": 5732662.10643
     },
     {
-      "price_low": 73234.265,
-      "price_high": 73530.76000000001,
-      "price_mid": 73382.51250000001,
-      "distance_pct": 23.750000000000018,
+      "price_low": 73262.67000000001,
+      "price_high": 73559.28,
+      "price_mid": 73410.975,
+      "distance_pct": 23.75000000000001,
       "long_notional": 0.0,
-      "short_notional": 5258565.40205
+      "short_notional": 1110004.4706
     },
     {
-      "price_low": 73530.76000000001,
-      "price_high": 73827.255,
-      "price_mid": 73679.0075,
+      "price_low": 73559.28,
+      "price_high": 73855.89000000001,
+      "price_mid": 73707.585,
       "distance_pct": 24.25000000000001,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 73827.255,
-      "price_high": 74123.75,
-      "price_mid": 73975.5025,
-      "distance_pct": 24.750000000000004,
+      "price_low": 73855.89000000001,
+      "price_high": 74152.5,
+      "price_mid": 74004.195,
+      "distance_pct": 24.75000000000001,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 74123.75,
-      "price_high": 74420.24500000001,
-      "price_mid": 74271.9975,
-      "distance_pct": 25.249999999999993,
+      "price_low": 74152.5,
+      "price_high": 74449.11000000002,
+      "price_mid": 74300.80500000001,
+      "distance_pct": 25.25000000000001,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 74420.24500000001,
-      "price_high": 74716.74,
-      "price_mid": 74568.49250000001,
+      "price_low": 74449.11000000002,
+      "price_high": 74745.72,
+      "price_mid": 74597.41500000001,
       "distance_pct": 25.75000000000001,
       "long_notional": 0.0,
-      "short_notional": 50592182.3166
+      "short_notional": 50596329.880128
     },
     {
-      "price_low": 74716.74,
-      "price_high": 75013.235,
-      "price_mid": 74864.9875,
-      "distance_pct": 26.250000000000007,
+      "price_low": 74745.72,
+      "price_high": 75042.33000000002,
+      "price_mid": 74894.02500000001,
+      "distance_pct": 26.25000000000001,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 75013.235,
-      "price_high": 75309.73000000001,
-      "price_mid": 75161.48250000001,
-      "distance_pct": 26.750000000000025,
+      "price_low": 75042.33000000002,
+      "price_high": 75338.94,
+      "price_mid": 75190.63500000001,
+      "distance_pct": 26.750000000000018,
+      "long_notional": 0.0,
+      "short_notional": 721857.11468
+    },
+    {
+      "price_low": 75338.94,
+      "price_high": 75635.55000000002,
+      "price_mid": 75487.24500000001,
+      "distance_pct": 27.250000000000018,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 75309.73000000001,
-      "price_high": 75606.225,
-      "price_mid": 75457.97750000001,
-      "distance_pct": 27.250000000000014,
+      "price_low": 75635.55000000002,
+      "price_high": 75932.16,
+      "price_mid": 75783.85500000001,
+      "distance_pct": 27.750000000000018,
       "long_notional": 0.0,
-      "short_notional": 722015.48614
+      "short_notional": 3779953.26777
     },
     {
-      "price_low": 75606.225,
-      "price_high": 75902.72,
-      "price_mid": 75754.4725,
-      "distance_pct": 27.750000000000007,
+      "price_low": 75932.16,
+      "price_high": 76228.77,
+      "price_mid": 76080.465,
+      "distance_pct": 28.249999999999993,
       "long_notional": 0.0,
-      "short_notional": 3781293.06588
+      "short_notional": 13757282.6349
     },
     {
-      "price_low": 75902.72,
-      "price_high": 76199.215,
-      "price_mid": 76050.9675,
-      "distance_pct": 28.249999999999996,
-      "long_notional": 0.0,
-      "short_notional": 13757979.26496
-    },
-    {
-      "price_low": 76199.215,
-      "price_high": 76495.71,
-      "price_mid": 76347.4625,
-      "distance_pct": 28.749999999999993,
+      "price_low": 76228.77,
+      "price_high": 76525.38,
+      "price_mid": 76377.07500000001,
+      "distance_pct": 28.75000000000002,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 76495.71,
-      "price_high": 76792.205,
-      "price_mid": 76643.9575,
-      "distance_pct": 29.25000000000001,
+      "price_low": 76525.38,
+      "price_high": 76821.99000000002,
+      "price_mid": 76673.68500000001,
+      "distance_pct": 29.25000000000002,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 76792.205,
-      "price_high": 77088.7,
-      "price_mid": 76940.4525,
-      "distance_pct": 29.75,
+      "price_low": 76821.99000000002,
+      "price_high": 77118.6,
+      "price_mid": 76970.29500000001,
+      "distance_pct": 29.75000000000002,
       "long_notional": 0.0,
-      "short_notional": 12454680.0
+      "short_notional": 12459300.0
     },
     {
-      "price_low": 77088.7,
-      "price_high": 77385.195,
-      "price_mid": 77236.94750000001,
-      "distance_pct": 30.250000000000014,
+      "price_low": 77118.6,
+      "price_high": 77415.21000000002,
+      "price_mid": 77266.90500000001,
+      "distance_pct": 30.25000000000002,
       "long_notional": 0.0,
-      "short_notional": 551747.70324
+      "short_notional": 551720.031327
     },
     {
-      "price_low": 77385.195,
-      "price_high": 77681.69,
-      "price_mid": 77533.4425,
-      "distance_pct": 30.750000000000004,
+      "price_low": 77415.21000000002,
+      "price_high": 77711.82,
+      "price_mid": 77563.51500000001,
+      "distance_pct": 30.75000000000002,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 77681.69,
-      "price_high": 77978.185,
-      "price_mid": 77829.9375,
+      "price_low": 77711.82,
+      "price_high": 78008.43000000001,
+      "price_mid": 77860.125,
       "distance_pct": 31.25,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 77978.185,
-      "price_high": 78274.68000000001,
-      "price_mid": 78126.4325,
-      "distance_pct": 31.749999999999996,
-      "long_notional": 0.0,
-      "short_notional": 1931369.91696
-    },
-    {
-      "price_low": 78274.68000000001,
-      "price_high": 78571.175,
-      "price_mid": 78422.9275,
-      "distance_pct": 32.25000000000001,
+      "price_low": 78008.43000000001,
+      "price_high": 78305.04000000001,
+      "price_mid": 78156.73500000002,
+      "distance_pct": 31.75000000000003,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 78571.175,
-      "price_high": 78867.67,
-      "price_mid": 78719.4225,
-      "distance_pct": 32.75,
+      "price_low": 78305.04000000001,
+      "price_high": 78601.65000000001,
+      "price_mid": 78453.345,
+      "distance_pct": 32.25,
       "long_notional": 0.0,
-      "short_notional": 2844432.0
+      "short_notional": 4777768.22244
     },
     {
-      "price_low": 78867.67,
-      "price_high": 79164.165,
-      "price_mid": 79015.9175,
-      "distance_pct": 33.24999999999999,
-      "long_notional": 0.0,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 79164.165,
-      "price_high": 79460.66,
-      "price_mid": 79312.4125,
-      "distance_pct": 33.75000000000001,
-      "long_notional": 0.0,
-      "short_notional": 62229.80832
-    },
-    {
-      "price_low": 79460.66,
-      "price_high": 79757.15500000001,
-      "price_mid": 79608.9075,
-      "distance_pct": 34.25,
+      "price_low": 78601.65000000001,
+      "price_high": 78898.26000000001,
+      "price_mid": 78749.95500000002,
+      "distance_pct": 32.75000000000003,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 79757.15500000001,
-      "price_high": 80053.65000000001,
-      "price_mid": 79905.40250000001,
-      "distance_pct": 34.75000000000002,
+      "price_low": 78898.26000000001,
+      "price_high": 79194.87,
+      "price_mid": 79046.565,
+      "distance_pct": 33.25,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 80053.65000000001,
-      "price_high": 80350.145,
-      "price_mid": 80201.8975,
+      "price_low": 79194.87,
+      "price_high": 79491.48000000001,
+      "price_mid": 79343.175,
+      "distance_pct": 33.75,
+      "long_notional": 0.0,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 79491.48000000001,
+      "price_high": 79788.09000000001,
+      "price_mid": 79639.785,
+      "distance_pct": 34.25000000000001,
+      "long_notional": 0.0,
+      "short_notional": 62194.11104
+    },
+    {
+      "price_low": 79788.09000000001,
+      "price_high": 80084.70000000001,
+      "price_mid": 79936.39500000002,
+      "distance_pct": 34.75000000000003,
+      "long_notional": 0.0,
+      "short_notional": 2369960.0
+    },
+    {
+      "price_low": 80084.70000000001,
+      "price_high": 80381.31000000001,
+      "price_mid": 80233.005,
       "distance_pct": 35.25000000000001,
       "long_notional": 0.0,
-      "short_notional": 2370320.0
+      "short_notional": 0.0
     },
     {
-      "price_low": 80350.145,
-      "price_high": 80646.64000000001,
-      "price_mid": 80498.39250000002,
+      "price_low": 80381.31000000001,
+      "price_high": 80677.92000000001,
+      "price_mid": 80529.61500000002,
       "distance_pct": 35.75000000000003,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 80646.64000000001,
-      "price_high": 80943.13500000001,
-      "price_mid": 80794.88750000001,
-      "distance_pct": 36.25000000000002,
+      "price_low": 80677.92000000001,
+      "price_high": 80974.53,
+      "price_mid": 80826.225,
+      "distance_pct": 36.25000000000001,
       "long_notional": 0.0,
-      "short_notional": 4729488.08259
+      "short_notional": 4730928.124819
     },
     {
-      "price_low": 80943.13500000001,
-      "price_high": 81239.63,
-      "price_mid": 81091.3825,
+      "price_low": 80974.53,
+      "price_high": 81271.14000000001,
+      "price_mid": 81122.835,
       "distance_pct": 36.75000000000001,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 81239.63,
-      "price_high": 81536.125,
-      "price_mid": 81387.8775,
-      "distance_pct": 37.25000000000001,
+      "price_low": 81271.14000000001,
+      "price_high": 81567.75,
+      "price_mid": 81419.445,
+      "distance_pct": 37.250000000000014,
       "long_notional": 0.0,
-      "short_notional": 2435944.78592
+      "short_notional": 2438904.22208
     },
     {
-      "price_low": 81536.125,
-      "price_high": 81832.62000000001,
-      "price_mid": 81684.3725,
-      "distance_pct": 37.74999999999999,
+      "price_low": 81567.75,
+      "price_high": 81864.36000000002,
+      "price_mid": 81716.05500000001,
+      "distance_pct": 37.750000000000014,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 81832.62000000001,
-      "price_high": 82129.115,
-      "price_mid": 81980.86750000001,
+      "price_low": 81864.36000000002,
+      "price_high": 82160.97000000002,
+      "price_mid": 82012.66500000001,
       "distance_pct": 38.250000000000014,
       "long_notional": 0.0,
-      "short_notional": 35654792.83846
+      "short_notional": 35691518.4572
     },
     {
-      "price_low": 82129.115,
-      "price_high": 82425.61,
-      "price_mid": 82277.3625,
-      "distance_pct": 38.75000000000001,
+      "price_low": 82160.97000000002,
+      "price_high": 82457.58000000002,
+      "price_mid": 82309.27500000002,
+      "distance_pct": 38.75000000000004,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 82425.61,
-      "price_high": 82722.10500000001,
-      "price_mid": 82573.85750000001,
+      "price_low": 82457.58000000002,
+      "price_high": 82754.19,
+      "price_mid": 82605.88500000001,
       "distance_pct": 39.25000000000002,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 82722.10500000001,
-      "price_high": 83018.6,
-      "price_mid": 82870.35250000001,
-      "distance_pct": 39.750000000000014,
+      "price_low": 82754.19,
+      "price_high": 83050.80000000002,
+      "price_mid": 82902.49500000001,
+      "distance_pct": 39.75000000000002,
+      "long_notional": 0.0,
+      "short_notional": 14613339.94879
+    },
+    {
+      "price_low": 83050.80000000002,
+      "price_high": 83347.41,
+      "price_mid": 83199.10500000001,
+      "distance_pct": 40.25000000000002,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 83018.6,
-      "price_high": 83315.095,
-      "price_mid": 83166.8475,
-      "distance_pct": 40.25000000000001,
+      "price_low": 83347.41,
+      "price_high": 83644.02000000002,
+      "price_mid": 83495.71500000001,
+      "distance_pct": 40.75000000000002,
       "long_notional": 0.0,
-      "short_notional": 14595606.80743
+      "short_notional": 2912464.28256
     },
     {
-      "price_low": 83315.095,
-      "price_high": 83611.59000000001,
-      "price_mid": 83463.3425,
-      "distance_pct": 40.75,
-      "long_notional": 0.0,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 83611.59000000001,
-      "price_high": 83908.085,
-      "price_mid": 83759.83750000001,
-      "distance_pct": 41.250000000000014,
-      "long_notional": 0.0,
-      "short_notional": 2908781.41056
-    },
-    {
-      "price_low": 83908.085,
-      "price_high": 84204.58,
-      "price_mid": 84056.3325,
-      "distance_pct": 41.75000000000001,
+      "price_low": 83644.02000000002,
+      "price_high": 83940.63,
+      "price_mid": 83792.32500000001,
+      "distance_pct": 41.25000000000002,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 84204.58,
-      "price_high": 84501.075,
-      "price_mid": 84352.8275,
-      "distance_pct": 42.25,
+      "price_low": 83940.63,
+      "price_high": 84237.24000000002,
+      "price_mid": 84088.93500000001,
+      "distance_pct": 41.75000000000002,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 84501.075,
-      "price_high": 84797.57,
-      "price_mid": 84649.32250000001,
-      "distance_pct": 42.750000000000014,
+      "price_low": 84237.24000000002,
+      "price_high": 84533.85,
+      "price_mid": 84385.54500000001,
+      "distance_pct": 42.25000000000002,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 84797.57,
-      "price_high": 85094.065,
-      "price_mid": 84945.8175,
-      "distance_pct": 43.25000000000001,
+      "price_low": 84533.85,
+      "price_high": 84830.46000000002,
+      "price_mid": 84682.15500000001,
+      "distance_pct": 42.75000000000002,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 85094.065,
-      "price_high": 85390.56,
-      "price_mid": 85242.3125,
+      "price_low": 84830.46000000002,
+      "price_high": 85127.07,
+      "price_mid": 84978.76500000001,
+      "distance_pct": 43.25000000000002,
+      "long_notional": 0.0,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 85127.07,
+      "price_high": 85423.68000000001,
+      "price_mid": 85275.375,
       "distance_pct": 43.75,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 85390.56,
-      "price_high": 85687.05500000001,
-      "price_mid": 85538.8075,
-      "distance_pct": 44.24999999999999,
+      "price_low": 85423.68000000001,
+      "price_high": 85720.29000000001,
+      "price_mid": 85571.98500000002,
+      "distance_pct": 44.25000000000003,
+      "long_notional": 0.0,
+      "short_notional": 310395.81155
+    },
+    {
+      "price_low": 85720.29000000001,
+      "price_high": 86016.90000000001,
+      "price_mid": 85868.595,
+      "distance_pct": 44.75,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 85687.05500000001,
-      "price_high": 85983.55,
-      "price_mid": 85835.3025,
-      "distance_pct": 44.75000000000001,
-      "long_notional": 0.0,
-      "short_notional": 310437.72507
-    },
-    {
-      "price_low": 85983.55,
-      "price_high": 86280.045,
-      "price_mid": 86131.7975,
-      "distance_pct": 45.25,
+      "price_low": 86016.90000000001,
+      "price_high": 86313.51000000001,
+      "price_mid": 86165.20500000002,
+      "distance_pct": 45.25000000000003,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 86280.045,
-      "price_high": 86576.54000000001,
-      "price_mid": 86428.29250000001,
-      "distance_pct": 45.75000000000002,
+      "price_low": 86313.51000000001,
+      "price_high": 86610.12000000002,
+      "price_mid": 86461.81500000002,
+      "distance_pct": 45.75000000000003,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 86576.54000000001,
-      "price_high": 86873.035,
-      "price_mid": 86724.7875,
-      "distance_pct": 46.25000000000001,
+      "price_low": 86610.12000000002,
+      "price_high": 86906.73000000001,
+      "price_mid": 86758.42500000002,
+      "distance_pct": 46.25000000000003,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 86873.035,
-      "price_high": 87169.53000000001,
-      "price_mid": 87021.2825,
-      "distance_pct": 46.75,
+      "price_low": 86906.73000000001,
+      "price_high": 87203.34000000001,
+      "price_mid": 87055.035,
+      "distance_pct": 46.75000000000001,
+      "long_notional": 0.0,
+      "short_notional": 25588930.686
+    },
+    {
+      "price_low": 87203.34000000001,
+      "price_high": 87499.95000000001,
+      "price_mid": 87351.64500000002,
+      "distance_pct": 47.25000000000003,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 87169.53000000001,
-      "price_high": 87466.02500000001,
-      "price_mid": 87317.77750000001,
-      "distance_pct": 47.25000000000002,
-      "long_notional": 0.0,
-      "short_notional": 39384987.11034
-    },
-    {
-      "price_low": 87466.02500000001,
-      "price_high": 87762.52,
-      "price_mid": 87614.2725,
+      "price_low": 87499.95000000001,
+      "price_high": 87796.56000000001,
+      "price_mid": 87648.255,
       "distance_pct": 47.75000000000001,
       "long_notional": 0.0,
-      "short_notional": 0.0
+      "short_notional": 13833154.397906
     },
     {
-      "price_low": 87762.52,
-      "price_high": 88059.01500000001,
-      "price_mid": 87910.76750000002,
+      "price_low": 87796.56000000001,
+      "price_high": 88093.17000000001,
+      "price_mid": 87944.86500000002,
       "distance_pct": 48.25000000000003,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 88059.01500000001,
-      "price_high": 88355.51000000001,
-      "price_mid": 88207.26250000001,
-      "distance_pct": 48.75000000000002,
+      "price_low": 88093.17000000001,
+      "price_high": 88389.78,
+      "price_mid": 88241.475,
+      "distance_pct": 48.75000000000001,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 88355.51000000001,
-      "price_high": 88652.005,
-      "price_mid": 88503.7575,
+      "price_low": 88389.78,
+      "price_high": 88686.39000000001,
+      "price_mid": 88538.085,
       "distance_pct": 49.25000000000001,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 88652.005,
-      "price_high": 88948.5,
-      "price_mid": 88800.2525,
-      "distance_pct": 49.75000000000001,
+      "price_low": 88686.39000000001,
+      "price_high": 88983.0,
+      "price_mid": 88834.695,
+      "distance_pct": 49.750000000000014,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 88948.5,
-      "price_high": 89244.99500000001,
-      "price_mid": 89096.7475,
-      "distance_pct": 50.24999999999999,
+      "price_low": 88983.0,
+      "price_high": 89279.61000000002,
+      "price_mid": 89131.30500000001,
+      "distance_pct": 50.250000000000014,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 89244.99500000001,
-      "price_high": 89541.49,
-      "price_mid": 89393.24250000001,
+      "price_low": 89279.61000000002,
+      "price_high": 89576.22000000002,
+      "price_mid": 89427.91500000001,
       "distance_pct": 50.750000000000014,
       "long_notional": 0.0,
-      "short_notional": 5305404.3825
+      "short_notional": 5312773.745887
     },
     {
-      "price_low": 89541.49,
-      "price_high": 89837.985,
-      "price_mid": 89689.7375,
-      "distance_pct": 51.25000000000001,
+      "price_low": 89576.22000000002,
+      "price_high": 89872.83,
+      "price_mid": 89724.52500000001,
+      "distance_pct": 51.250000000000014,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 89837.985,
-      "price_high": 90134.48000000001,
-      "price_mid": 89986.23250000001,
+      "price_low": 89872.83,
+      "price_high": 90169.44,
+      "price_mid": 90021.13500000001,
       "distance_pct": 51.75000000000002,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 90134.48000000001,
-      "price_high": 90430.975,
-      "price_mid": 90282.72750000001,
+      "price_low": 90169.44,
+      "price_high": 90466.05000000002,
+      "price_mid": 90317.74500000001,
       "distance_pct": 52.25000000000002,
       "long_notional": 0.0,
-      "short_notional": 202200.669
+      "short_notional": 202013.064
     },
     {
-      "price_low": 90430.975,
-      "price_high": 90727.47000000002,
-      "price_mid": 90579.2225,
-      "distance_pct": 52.75000000000001,
+      "price_low": 90466.05000000002,
+      "price_high": 90762.66000000002,
+      "price_mid": 90614.35500000001,
+      "distance_pct": 52.75000000000002,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 90727.47000000002,
-      "price_high": 91023.96500000001,
-      "price_mid": 90875.71750000001,
-      "distance_pct": 53.25000000000002,
+      "price_low": 90762.66000000002,
+      "price_high": 91059.27000000002,
+      "price_mid": 90910.96500000003,
+      "distance_pct": 53.25000000000004,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 91023.96500000001,
-      "price_high": 91320.46,
-      "price_mid": 91172.21250000001,
+      "price_low": 91059.27000000002,
+      "price_high": 91355.88,
+      "price_mid": 91207.57500000001,
       "distance_pct": 53.75000000000002,
       "long_notional": 0.0,
-      "short_notional": 0.0
+      "short_notional": 749489.50023
     },
     {
-      "price_low": 91320.46,
-      "price_high": 91616.95500000002,
-      "price_mid": 91468.70750000002,
-      "distance_pct": 54.25000000000003,
+      "price_low": 91355.88,
+      "price_high": 91652.49,
+      "price_mid": 91504.185,
+      "distance_pct": 54.25,
       "long_notional": 0.0,
-      "short_notional": 748958.40477
+      "short_notional": 1008712.0
     },
     {
-      "price_low": 91616.95500000002,
-      "price_high": 91913.45000000001,
-      "price_mid": 91765.20250000001,
+      "price_low": 91652.49,
+      "price_high": 91949.1,
+      "price_mid": 91800.79500000001,
       "distance_pct": 54.75000000000002,
       "long_notional": 0.0,
-      "short_notional": 1007403.0
+      "short_notional": 0.0
     },
     {
-      "price_low": 91913.45000000001,
-      "price_high": 92209.945,
-      "price_mid": 92061.69750000001,
-      "distance_pct": 55.25000000000001,
+      "price_low": 91949.1,
+      "price_high": 92245.71,
+      "price_mid": 92097.405,
+      "distance_pct": 55.25,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 92209.945,
-      "price_high": 92506.44000000002,
-      "price_mid": 92358.1925,
-      "distance_pct": 55.750000000000014,
+      "price_low": 92245.71,
+      "price_high": 92542.32,
+      "price_mid": 92394.01500000001,
+      "distance_pct": 55.75000000000002,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 92506.44000000002,
-      "price_high": 92802.93500000001,
-      "price_mid": 92654.68750000001,
-      "distance_pct": 56.25000000000002,
+      "price_low": 92542.32,
+      "price_high": 92838.93000000001,
+      "price_mid": 92690.625,
+      "distance_pct": 56.25,
       "long_notional": 0.0,
-      "short_notional": 31854146.01774
+      "short_notional": 31574449.286013998
     },
     {
-      "price_low": 92802.93500000001,
-      "price_high": 93099.43000000001,
-      "price_mid": 92951.18250000001,
-      "distance_pct": 56.750000000000014,
-      "long_notional": 0.0,
-      "short_notional": 0.0
-    },
-    {
-      "price_low": 93099.43000000001,
-      "price_high": 93395.925,
-      "price_mid": 93247.6775,
-      "distance_pct": 57.250000000000014,
+      "price_low": 92838.93000000001,
+      "price_high": 93135.54000000001,
+      "price_mid": 92987.23500000002,
+      "distance_pct": 56.75000000000002,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 93395.925,
-      "price_high": 93692.42000000001,
-      "price_mid": 93544.17250000002,
+      "price_low": 93135.54000000001,
+      "price_high": 93432.15000000001,
+      "price_mid": 93283.845,
+      "distance_pct": 57.25,
+      "long_notional": 0.0,
+      "short_notional": 0.0
+    },
+    {
+      "price_low": 93432.15000000001,
+      "price_high": 93728.76000000001,
+      "price_mid": 93580.45500000002,
       "distance_pct": 57.75000000000002,
       "long_notional": 0.0,
-      "short_notional": 7322842.05094
+      "short_notional": 7344548.14694
     },
     {
-      "price_low": 93692.42000000001,
-      "price_high": 93988.91500000001,
-      "price_mid": 93840.66750000001,
-      "distance_pct": 58.250000000000014,
+      "price_low": 93728.76000000001,
+      "price_high": 94025.37000000001,
+      "price_mid": 93877.065,
+      "distance_pct": 58.25,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 93988.91500000001,
-      "price_high": 94285.41000000002,
-      "price_mid": 94137.1625,
-      "distance_pct": 58.750000000000014,
+      "price_low": 94025.37000000001,
+      "price_high": 94321.98000000001,
+      "price_mid": 94173.67500000002,
+      "distance_pct": 58.75000000000002,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 94285.41000000002,
-      "price_high": 94581.905,
-      "price_mid": 94433.6575,
+      "price_low": 94321.98000000001,
+      "price_high": 94618.59000000001,
+      "price_mid": 94470.285,
       "distance_pct": 59.25,
       "long_notional": 0.0,
       "short_notional": 0.0
     },
     {
-      "price_low": 94581.905,
-      "price_high": 94878.40000000001,
-      "price_mid": 94730.1525,
-      "distance_pct": 59.74999999999999,
+      "price_low": 94618.59000000001,
+      "price_high": 94915.20000000001,
+      "price_mid": 94766.89500000002,
+      "distance_pct": 59.750000000000036,
       "long_notional": 0.0,
       "short_notional": 0.0
     }
   ],
   "summary_row": {
-    "timestamp": "2026-11-30T09:34:42+00:00",
+    "timestamp": "2026-11-30T09:44:42+00:00",
     "coin": "BTC",
-    "mark_px": 59299.0,
-    "oracle_px": 59334.0,
-    "funding_hourly": -1.44821e-05,
-    "oi_btc": 37816.22962,
-    "oi_usd": 2242464600.23638,
-    "cfi": 24.74,
+    "mark_px": 59322.0,
+    "oracle_px": 59357.0,
+    "funding_hourly": -1.31927e-05,
+    "oi_btc": 37802.23732,
+    "oi_usd": 2242504322.29704,
+    "cfi": 24.81,
     "regime": "calm",
-    "asymmetry": 0.2861,
-    "long_pressure": 67541833.82973665,
-    "short_pressure": 121683493.56907791,
-    "liq_within_2pct_usd": 100222722.54669398,
-    "liq_within_5pct_usd": 175703621.19366598,
-    "liq_within_10pct_usd": 289815409.0605309,
+    "asymmetry": 0.2877,
+    "long_pressure": 67619852.86387566,
+    "short_pressure": 122253789.24685012,
+    "liq_within_2pct_usd": 99863892.30309698,
+    "liq_within_5pct_usd": 175911375.63951,
+    "liq_within_10pct_usd": 290250750.907427,
     "n_wallets": 2000,
-    "n_positions": 250,
-    "sampled_notional_usd": 764920016.2787519,
-    "coverage_ratio": 0.3411068411952282,
+    "n_positions": 251,
+    "sampled_notional_usd": 765199245.6670511,
+    "coverage_ratio": 0.34122531584832927,
     "n_null_liqpx": 93,
-    "n_dust_filtered": 35,
-    "n_far_filtered": 73
+    "n_dust_filtered": 37,
+    "n_far_filtered": 72
   }
 }
